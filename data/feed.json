@@ -1,6 +1,127 @@
 {
-  "generatedAt": "2026-12-18T01:34:36.379660+00:00",
+  "generatedAt": "2026-12-19T01:33:03.457287+00:00",
   "articles": [
+    {
+      "id": "news-google-com-kh-ng-m-ng-x-h-i-l-n-i-ph-t-t-n-th-ng-tin-sai-s-th-t-ng-nai-online",
+      "title": "Không để mạng xã hội là nơi phát tán thông tin sai sự thật - Đồng Nai Online",
+      "summary": "Không để mạng xã hội là nơi phát tán thông tin sai sự thật Đồng Nai Online",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcngwUWlnT2wyQmlic0RXWlR2dHN6aFJNTjlGN21ETEhNMWFvVV9NMWs5Qm9jMnhZWEtCbHNHSnMwckZyWlNkNEo0bzJpU0Z1MFg2WXFRWU5aREFneXdadUFlZl9xMVY0dlZUV1lheUp1VTk3SlBKX3lOdHlicFNsQXVLa1ZUS2xuR0w1cnBNUUh1VlVTaFFoX0pjZ1I?oc=5",
+      "published": "2026-12-18T23:42:00+00:00",
+      "source": "Đồng Nai Online",
+      "topic": "Xã hội",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-nh-n-di-n-v-ph-n-b-c-lu-n-i-u-xuy-n-t-c-hi-p-nh-th-ng-m-i-i-ng-vi-t-nam-hoa-k-tin-sk",
+      "title": "Nhận diện và phản bác luận điệu xuyên tạc Hiệp định thương mại đối ứng Việt Nam - Hoa Kỳ - tin.skydoor.net",
+      "summary": "Nhận diện và phản bác luận điệu xuyên tạc Hiệp định thương mại đối ứng Việt Nam - Hoa Kỳ tin.skydoor.net",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmQwVnR4UkYtVGdiU3EzazZXeWZhX1BRSUMtTmxBM2ZONDlQZXNpSDAzeWdmeXRvd2dpV2paVFM2LTFadWpvS3VwVEZ5Nm5ieWN2Z1UxdnNNV3RieGFVeG9VZEJiYUNNdUlEWkdJN1FkaEFTTWFxVE5rVHZXRGU3VklyWG9McWljSkptUDJ6N0owZGI2TkNsY3U1T2JYZEk?oc=5",
+      "published": "2026-12-18T23:15:36+00:00",
+      "source": "tin.skydoor.net",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "dantri-com-vn-b-c-tr-n-v-b-c-h-o-nho-ng-c-a-b-t-ng-s-n-nh-t-nam",
+      "title": "Bóc trần vỏ bọc hào nhoáng của Bất động sản Nhật Nam",
+      "summary": "(Dân trí) - Để tạo dựng \"vỏ bọc\" cho Bất động sản Nhật Nam, Vũ Thị Thúy thổi phồng tiềm lực kinh tế, lập hợp đồng khống, thậm chí sử dụng hình ảnh những lẵng hoa mạo danh để tăng thêm niềm tin với nhà đầu tư.",
+      "url": "https://dantri.com.vn/phap-luat/boc-tran-vo-boc-hao-nhoang-cua-bat-dong-san-nhat-nam-20261218223535805.htm",
+      "published": "2026-12-18T23:11:00+00:00",
+      "source": "Dân trí",
+      "topic": "Kinh tế",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-t-ch-xanh-tr-ch-nhi-m-s-20-nh-n-di-n-lu-n-i-u-xuy-n-t-c-b-o-m-quy-n-tr-v-qu-h-ng-c-a",
+      "title": "Tích xanh trách nhiệm số 20: Nhận diện luận điệu xuyên tạc, bảo đảm quyền trở về quê hương của kiều bào - Trung tâm Nội dung số và Truyền thông",
+      "summary": "Tích xanh trách nhiệm số 20: Nhận diện luận điệu xuyên tạc, bảo đảm quyền trở về quê hương của kiều bào Trung tâm Nội dung số và Truyền thông",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPX0tJMHV2VDNTZXlzcW1OT3lQSkdJOGx0bHBXTXpLNzNEWUl3S2R1NWxfVTR2LUs0T1VDRGV2MElNU2d1WDJwZ2FjVjJXWVlIbHRVWkJCZkRyMHlCdXp0WmQ4N2g4NGhMSmhHSGtDQlFWRGpuU3hOZUVpdVcwLTJkckhfZ2xMR01hdGhLY1JWWlROUW54aG5GNkktMGc2STBvSXpRLVN2c1hXWEV6ZkpRX0RJa1BzcElQdktvVTZ2d3Vqa09OcGYtRzFjWE0yWlVkeFJMRjB2cVVaSS1NWjQzRkR6bw?oc=5",
+      "published": "2026-12-18T22:27:20+00:00",
+      "source": "Trung tâm Nội dung số và Truyền thông",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-ph-n-b-c-nh-ng-lu-n-i-u-xuy-n-t-c-m-c-ti-u-t-ng-tr-ng-dangcongsan-vn",
+      "title": "Phản bác những luận điệu xuyên tạc mục tiêu tăng trưởng - dangcongsan.vn",
+      "summary": "Phản bác những luận điệu xuyên tạc mục tiêu tăng trưởng dangcongsan.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbW54emlBS2dEZ0NON2VWVUxKeVU1V0I4OWk5ZU1FNjVnSzZNSFFHc05hRWlyaWNSVE9IN1l2b1M0MzEwUWllZGtFQzZlVExtUGxqeGtIckEtZnhpN1d2Zl9pM1BFVUJWNkxKWEduNi1LYndpeDQ1RGJ0QnFGNmhsN28xM3gzRzdfeVhEVjhYSlQ3VEFTQVZZT09OenJMUUYwMm9Ca2E5eWI4Zw?oc=5",
+      "published": "2026-12-18T09:46:40+00:00",
+      "source": "dangcongsan.vn",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-ph-ng-1-b-o-l-c-tuy-n-truy-n-lu-t-an-ninh-m-ng-k-n-ng-ph-ng-ch-ng-l-a-o-tr-c",
+      "title": "Công an phường 1 Bảo Lộc tuyên truyền Luật An ninh mạng, kỹ năng phòng, chống lừa đảo trực tuyến và nhận diện thông tin sai sự thật cho hội viên Hội Liên hiệp Phụ nữ phường - Công an tỉnh Lâm Đồng",
+      "summary": "Công an phường 1 Bảo Lộc tuyên truyền Luật An ninh mạng, kỹ năng phòng, chống lừa đảo trực tuyến và nhận diện thông tin sai sự thật cho hội viên Hội Liên hiệp Phụ nữ phường Công an tỉnh Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOcnVBRHN4Q1pvUG92SFhpTGFHZlJFRVVob1BPeGMtaldGVmU3QmdObzFaYUluY1AwZWNMd1ZLSEdhcFJDUXB4TkFHOUxJYlNZSldLSDJ1SnpNZ0dNQ0U4ZU54Vk9KZkpCNzZDZk9VbTBJcV9Taldjd1pUSDJ2Wld0ZjdRTUYtYkVMYlBtdjJMVFFyVXBpVEE0NjJrNDR3aW5UNF95NkpSRE1FOVpQQ1I4dy1PWXFTajNSWU1UWEFybV96YkVSMGI1dE9TbXU3WllGRUdiaUN4NjdhVnY1MDI1SzhWTzRidDRHNGtldWpJcUlzS0RRTm1TdVcybVVSa1NoYmpJblhORlZ3eFpsZDlFMnpuYXNpN3UxQXhUcXFxMUVNZFMtbUpGT0lTVGRGdnhiVEdHRF9xdw?oc=5",
+      "published": "2026-12-18T08:11:00+00:00",
+      "source": "Công an tỉnh Lâm Đồng",
+      "topic": "An ninh mạng",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-x-b-v-n-n-x-ph-t-10-tri-u-ng-tr-ng-h-p-ng-t-i-th-ng-tin-sai-s-th-t-b-o-cao-b",
+      "title": "Công an xã Bế Văn Đàn xử phạt 10 triệu đồng trường hợp đăng tải thông tin sai sự thật - Báo Cao Bằng điện tử",
+      "summary": "Công an xã Bế Văn Đàn xử phạt 10 triệu đồng trường hợp đăng tải thông tin sai sự thật Báo Cao Bằng điện tử",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObFp1Z0tGR0ZyZklZUEhLNFhPQlM5akVuWE9DLXJtTnFmYWgxSFVqQnVteWJXZVFuQWhNdzNnNFBYRFNVdTcweW5QemVuZWpvTmxib3hFODUxdlR3UGkzak5DZXJNQ3VNai14TnpGc2xBWUdsbGhQLWdTdkg3VWJmTWVOSzhoeWlYRklrOVFpSEtXaDlGMDJHXzNHYllDS2ZQN09fNGtTckRvU3dVRUFDMjVXQ0RnRGI5Q25WTA?oc=5",
+      "published": "2026-12-18T06:30:24+00:00",
+      "source": "Báo Cao Bằng điện tử",
+      "topic": "Khác",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-ngh-quy-t-25-c-ng-c-ni-m-tin-ch-ng-tin-gi-hi-u-qu-b-o-c-ng-th-ng",
+      "title": "Nghị quyết 25: Củng cố niềm tin, chống tin giả hiệu quả - Báo Công Thương",
+      "summary": "Nghị quyết 25: Củng cố niềm tin, chống tin giả hiệu quả Báo Công Thương",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDBsT1N6dms3dnJfQzVBdFpPWnVPR3Ezd1BuM3JNamRkTlAzMWJTTGZ0SWQtOXV4UDc1ZVdXSU1RUFpEQ0R0UWZ6YlltOVowdF9ZWkFSck5rZUhkYUs3RU5XTzNfZ0FrSzVYREMwZ2N5UlpWcGFNUFgwb2pJZ3BVMlZ6RjhMU3FrYXlCMkEtWmZOTE5Ta2NsdkkwMHJCVnRnakxlbEtyaTZpS1FoMGc?oc=5",
+      "published": "2026-12-18T04:44:00+00:00",
+      "source": "Báo Công Thương",
+      "topic": "Khác",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-gi-v-ng-ni-m-tin-c-ng-ch-ng-tr-c-l-n-s-ng-tin-gi-v-deepfake-b-o-tin-t-c-v-d-n-t-c-tt",
+      "title": "Giữ vững niềm tin công chúng trước làn sóng tin giả và deepfake - Báo Tin tức và Dân tộc - TTXVN",
+      "summary": "Giữ vững niềm tin công chúng trước làn sóng tin giả và deepfake Báo Tin tức và Dân tộc - TTXVN",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1VXSEk5dUJ2TzJ3bDNORktha3ZkeVQ4NU9DUF9XRXluX3UwVDQ1T3FaRVpVVzBjOVhDb3hXU0lYaU1DOGtLZG1sT2lteDRsQWlCOGVCWnh5d2hrYm5ka2tjRzZsTW5wcWRXXzRvUUdmWGhZS2VVRXJ6RUs3d2pqZlpMZ2w1NExUMVN0dGJfMHFVUW03VktGeVhwaWRJSWdpeXVN?oc=5",
+      "published": "2026-12-18T03:37:45+00:00",
+      "source": "Báo Tin tức và Dân tộc - TTXVN",
+      "topic": "An ninh mạng",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-ng-i-ph-n-b-ph-t-12-5-tri-u-ng-v-b-nh-lu-n-xuy-n-t-c-tr-n-facebook-b-o-d-n-tr",
+      "title": "Người phụ nữ bị phạt 12,5 triệu đồng vì bình luận xuyên tạc trên Facebook - Báo Dân trí",
+      "summary": "Người phụ nữ bị phạt 12,5 triệu đồng vì bình luận xuyên tạc trên Facebook Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQjhmWUVCNUZzejlINm5zdDhoQThaT2ZCaDdWRTZlTENnZTk5YmZ3TXhENzBkVnpwRTl1QzJpTVJxY0t1dWctRGkyeFJVUXpvbWFIbXFNVjh2QUFuWHZZd3h0QmZaYUlvY3ZmendSNXhOdmpjMGlFQ2N3LTBETVQxOXFHYktmZ2hkR19kR1AwbVV4RGFpRlhBOE1CSzlxUjQwcDV0WFF6ckN3ZkZOSnVyQVNFR2lxVEtzX2d5V29JRFdMQQ?oc=5",
+      "published": "2026-12-18T03:05:31+00:00",
+      "source": "Báo Dân trí",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-ng-b-nh-lu-n-xuy-n-t-c-tr-n-facebook-ng-i-ph-n-b-ph-t-12-5-tri-u-ng-laodong-vn",
+      "title": "Đăng bình luận xuyên tạc trên Facebook, người phụ nữ bị phạt 12,5 triệu đồng - Laodong.vn",
+      "summary": "Đăng bình luận xuyên tạc trên Facebook, người phụ nữ bị phạt 12,5 triệu đồng Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZF85cTR0Q1JCbjNoRXNBVzdiUjFNVmV4NFdkakwzOWJwTHBZV2FvM29MaHR3XzNtZ0VCQjJwQTZYS29wWHBveWc1VnNuTU01NlZFVldxLUp1UHluV2lpOXlBYjZnZXFwOWJMQjJobXRDYU95djE0amRXc1RPclJfXzJnSldVdGstRGl6OEhtRWNXY1pvTlE1WTE3d3dPRHh6R2txaVBSbWgzSzB3bmsxOHJTZFVrUQ?oc=5",
+      "published": "2026-12-18T02:20:21+00:00",
+      "source": "Laodong.vn",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
     {
       "id": "news-google-com-nh-n-di-n-v-ph-n-b-c-lu-n-i-u-xuy-n-t-c-hi-p-nh-th-ng-m-i-i-ng-vi-t-nam-hoa-k-b-o-ph",
       "title": "Nhận diện và phản bác luận điệu xuyên tạc Hiệp định thương mại đối ứng Việt Nam - Hoa Kỳ - Báo Phú Thọ",
@@ -9,50 +130,6 @@
       "published": "2026-12-18T00:05:00+00:00",
       "source": "Báo Phú Thọ",
       "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "dantri-com-vn-nhi-u-tr-v-th-nh-ni-n-nh-p-vi-n-nghi-m-c-h-i-ch-ng-cai-ch-t-g-y-nghi-n",
-      "title": "Nhiều trẻ vị thành niên nhập viện nghi mắc hội chứng cai chất gây nghiện",
-      "summary": "(Dân trí) - Chỉ trong một tuần, Bệnh viện Nhi đồng 1 tiếp nhận hai trẻ 14 tuổi có biểu hiện co giật, kích động, vật vã, nghi liên quan đến việc sử dụng các chất gây nghiện không rõ nguồn gốc.",
-      "url": "https://dantri.com.vn/suc-khoe/nhieu-tre-vi-thanh-nien-nhap-vien-nghi-mac-hoi-chung-cai-chat-gay-nghien-20261217154651336.htm",
-      "published": "2026-12-17T23:32:14+00:00",
-      "source": "Dân trí",
-      "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ph-n-b-c-nh-ng-lu-n-i-u-xuy-n-t-c-m-c-ti-u-t-ng-tr-ng-b-o-nh-n-d-n-i-n-t",
-      "title": "Phản bác những luận điệu xuyên tạc mục tiêu tăng trưởng - Báo Nhân Dân điện tử",
-      "summary": "Phản bác những luận điệu xuyên tạc mục tiêu tăng trưởng Báo Nhân Dân điện tử",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOekp1QmoxdGNXaWRZTjhEMzJEVnRrTGpYeE9IWWtGSUdzSkk3bU1WWkNPZTVQbjlPekQ1WnF3MENoa3BGZWpqSjlTaGZxR1RRS05aMzRHWXpfcFpscDkxLU9RY2dYQUtaZnA2UGE2eUxMeU5Ecl91YVBYa2pqZHFieXlqODEyVVpSODZhaXM3dXBqNjFBR3c?oc=5",
-      "published": "2026-12-17T23:30:18+00:00",
-      "source": "Báo Nhân Dân điện tử",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "dantri-com-vn-th-m-m-t-i-h-c-b-gi-m-o-v-n-b-n-v-h-c-b-ng-to-n-ph-n",
-      "title": "Thêm một đại học bị giả mạo văn bản về học bổng toàn phần",
-      "summary": "(Dân trí) - Trường Đại học Sư phạm Huế cảnh báo sinh viên về văn bản giả mạo tên, con dấu và chữ ký lãnh đạo nhà trường để thông báo chương trình học bổng toàn phần.",
-      "url": "https://dantri.com.vn/giao-duc/them-mot-dai-hoc-bi-gia-mao-van-ban-ve-hoc-bong-toan-phan-20261217213527352.htm",
-      "published": "2026-12-17T22:49:26+00:00",
-      "source": "Dân trí",
-      "topic": "An ninh mạng",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-n-ng-cao-k-n-ng-qu-n-l-th-ng-tin-i-n-t-x-l-tin-gi-vietnam-vn",
-      "title": "Nâng cao kỹ năng quản lý thông tin điện tử, xử lý tin giả - Vietnam.vn",
-      "summary": "Nâng cao kỹ năng quản lý thông tin điện tử, xử lý tin giả Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaTFYRW11dHoyNjlCamFhNW9HYTAxbmYyNTA3NjZlZHljeFhjdFBENDVzS18wVmg2Qlp4M1h1NFB2Z2RocXJfcFo5THh4eElRSzVNUGhHeGEya1NMMENTaHh3Ml9pR0MwczVaNENpN2lJVElNSnRsb3djZFUwcHZ6dy1zcldmQQ?oc=5",
-      "published": "2026-12-17T14:14:08+00:00",
-      "source": "Vietnam.vn",
-      "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -123,46 +200,24 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-ph-n-b-c-lu-n-i-u-xuy-n-t-c-v-ph-n-b-ng-n-s-ch-b-o-h-n-im-i",
-      "title": "Phản bác luận điệu xuyên tạc về phân bổ ngân sách - Báo Hànộimới",
-      "summary": "Phản bác luận điệu xuyên tạc về phân bổ ngân sách Báo Hànộimới",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVmtQMWoybDVnMXU2VjNvb0o5R2hfMGx2cFhsUHFHMUVZLVlVNThEZWljaWlpb05FZElWT1R2cEU2ZVVpb0tZd29GbXk5Qjk2Qzc3anY3ZF9SekN5V0xvZEllNnNXbzZDNmN5S3NLZGdXZ2JrT0lJY0VLRGVUUXBfa1hWeXBRam1RcGc?oc=5",
-      "published": "2026-12-15T23:20:01+00:00",
-      "source": "Báo Hànộimới",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ng-th-ng-tin-sai-s-th-t-b-ph-t-12-5-tri-u-ng-phapluat-suckhoedoisong-vn",
-      "title": "Đăng thông tin sai sự thật, bị phạt 12,5 triệu đồng - phapluat.suckhoedoisong.vn",
-      "summary": "Đăng thông tin sai sự thật, bị phạt 12,5 triệu đồng phapluat.suckhoedoisong.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbmZYMllzYXJvazFGZGZOdHJrWGZXOFpRS2d5andjQWRXdFdEck9FWlJoVFlVZ0NrVmlnekZqaDRHRUpPNEk4UlJzUzcwQ1p6aVhjTHVjemZfQU5ubmJXOVN2aHkwbDhpM0d6WXE4Q0tQQk04Z1p3cmNXaHRkemZiZ0F1OUY5TXJRREpZZTk4OGFpSlEybFpiUGlhVGlZdw?oc=5",
-      "published": "2026-12-15T06:47:00+00:00",
-      "source": "phapluat.suckhoedoisong.vn",
+      "id": "news-google-com-n-c-ng-an-tr-nh-b-o-tin-gi-ng-i-n-ng-b-ph-t-3-5-tri-u-ng-laodong-vn",
+      "title": "Đến công an trình báo tin giả, người đàn ông bị phạt 3,5 triệu đồng - Laodong.vn",
+      "summary": "Đến công an trình báo tin giả, người đàn ông bị phạt 3,5 triệu đồng Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3ozbnIySExfLU0zaXF2aHpLTWFzZEI4X094ZzU2UUlLMkJaTzVfckwtQ2ppS2s5S1hLTXM3UzR5aXBMa09KSkZyMUh6cWpldzJlNlVDQUdHOTc0d1J1dEVZY3VJbDVaenJhUm1tNlpTVUtlRUl6Qk12aXJ3TkNUV0Npa1U0aHdtYXJIMUl2bGI3ekRZQ1czaXB0M0tBX3RBRlhrSmNVcW1JUQ?oc=5",
+      "published": "2026-12-15T07:44:44+00:00",
+      "source": "Laodong.vn",
       "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-nh-n-di-n-v-ph-n-b-c-c-c-lu-n-i-u-xuy-n-t-c-v-t-n-gi-o-b-i-cu-i-b-o-ng-nai",
-      "title": "Nhận diện và phản bác các luận điệu xuyên tạc về tôn giáo (Bài cuối) - Báo Đồng Nai",
-      "summary": "Nhận diện và phản bác các luận điệu xuyên tạc về tôn giáo (Bài cuối) Báo Đồng Nai",
+      "id": "news-google-com-nh-n-di-n-v-ph-n-b-c-c-c-lu-n-i-u-xuy-n-t-c-v-t-n-gi-o-b-i-cu-i-ng-nai-online",
+      "title": "Nhận diện và phản bác các luận điệu xuyên tạc về tôn giáo (Bài cuối) - Đồng Nai Online",
+      "summary": "Nhận diện và phản bác các luận điệu xuyên tạc về tôn giáo (Bài cuối) Đồng Nai Online",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTmVfbVpnU2tXUldUMWk3bHhVdXROUnRJdWZoclc0TUpaSnVtV1FJdWNITC1IVUlkQlotWTVOVGU0NGVIdFNpcnoxLWV6MzFmc3dzNzd0d0lYbjIzcnVKYkdQd0o0blNJUU5lZnk0UW9majFRSUhwOXRkb0QxYWRnZFhJQjVLWXZ5ajlEY0hnM1dfbmQ0cEMwRmd3WG5TMEV0b0EtY05hZw?oc=5",
       "published": "2026-12-15T00:29:00+00:00",
-      "source": "Báo Đồng Nai",
+      "source": "Đồng Nai Online",
       "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ng-n-ch-n-th-ng-tin-sai-s-th-t-v-thi-n-tai-b-o-n-ng-nghi-p-v-m-i-tr-ng",
-      "title": "Ngăn chặn thông tin sai sự thật về thiên tai - Báo Nông nghiệp và Môi trường",
-      "summary": "Ngăn chặn thông tin sai sự thật về thiên tai Báo Nông nghiệp và Môi trường",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb28tanBmS1NZZEVkMHVabV9mVUFVMG1TZ0Nfb1hXZ3d2T2hrQWJsOWtLZlpYeTRIMXh6ZWZFbWs1cmh4cjJxcnVCX25ENTZvcFN4LTlRN2JFMTBqUzYzTlVrWmw1aHNtYVlmRkJ2OXV6cHV2WFBpMll1WTNJbkttV0RCcmJDX0QzZk1GLUhpTk8zZw?oc=5",
-      "published": "2026-12-14T13:37:50+00:00",
-      "source": "Báo Nông nghiệp và Môi trường",
-      "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -184,17 +239,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTWwxWTdpbjkybDVFMk1lSFlNUTJZOXNmSWVmNmRaVDlzUmtKVWNZSjFxUUVxUVZDT2JUcVJTR2ptamdTTzllVXFMRDVBeXptTDJBakdmYXpSMVBvMW5fakNtR2ZXSTZhU2E2Z1hoRGJsTTJRRDRQNnJlNTBqV2FlNEhHUXFqaXA0bS1JRjlmLXJsOEhwN21lUWVFZkZjMm9hSnhvRURrYU95QWJTakV1TXJPbnY5U3NhX21mZ0NxSDNqekU?oc=5",
       "published": "2026-12-13T02:37:00+00:00",
       "source": "thuonghieucongluan.com.vn",
-      "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-3-ph-n-l-m-ng-chia-s-th-ng-tin-sai-s-th-t-v-hi-n-gh-p-m-laodong-vn",
-      "title": "3 phụ nữ ở Lâm Đồng chia sẻ thông tin sai sự thật về hiến ghép mô - Laodong.vn",
-      "summary": "3 phụ nữ ở Lâm Đồng chia sẻ thông tin sai sự thật về hiến ghép mô Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1lickxfNFhIR2o0UFdqZ3JBVG4tc0dFSG5TblpCdUJWNDhSNV9MbzIzUjlGVy1pT3lOSkVvUE9UeUZTejRvSTA4MFEtcXRnZWtZMndULUZucmtuc3BoSExXRFMxdEl6THBrVlEzRVExVkNEUEJkcHBYMUd1UGdxTjdob2pTUzhDX2JPX1BzdGI5R3ZkZzc2bmhxbGhwMmpjN2xocXJxSE1uQQ?oc=5",
-      "published": "2026-12-13T01:54:05+00:00",
-      "source": "Laodong.vn",
       "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -262,6 +306,28 @@
       "published": "2026-12-10T04:00:26+00:00",
       "source": "dangcongsan.vn",
       "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-l-m-ng-n-ng-cao-hi-u-qu-x-l-tin-gi-tr-n-kh-ng-gian-m-ng-b-o-l-m-ng",
+      "title": "Lâm Đồng nâng cao hiệu quả xử lý tin giả trên không gian mạng. - Báo Lâm Đồng",
+      "summary": "Lâm Đồng nâng cao hiệu quả xử lý tin giả trên không gian mạng. Báo Lâm Đồng",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQUV6QUhoZks1aWk5eTFWQjZlNm1kVHQ4MWcwNzBwOVY3S2tEcG45Sk1lY2U2LUpzMXBxZzBEMnlPaUdBYzdmeFpIUFNwWHpUU0Z0amhTbDVMLWN1WXhHT3UwYmRNYk5WZXdfOElCRkU3M056Z05iWnp3OXJsNm9wQU5pQUJma00xLVJ5eG9XNGdxaDBRdVR4MFI3cw?oc=5",
+      "published": "2026-12-09T10:49:01+00:00",
+      "source": "Báo Lâm Đồng",
+      "topic": "Khác",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-l-m-vi-c-v-i-2-ng-i-chia-s-tin-gi-t-i-qu-ng-tr-laodong-vn",
+      "title": "Công an làm việc với 2 người chia sẻ tin giả tại Quảng Trị - Laodong.vn",
+      "summary": "Công an làm việc với 2 người chia sẻ tin giả tại Quảng Trị Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUWU0Y3lvR1NUTllIS015bk9NUXdSTTFuZ2lwOU5pWjNBUTQzVE03cjV3ZEk1YXNqMUc0QmVBR20xUnVHUno0LU1KUXlkZ0xpVWEzdFEwTms5RjRSRzJIU0xxUFEzdUxMdTNUMGZpaGhGU2hLRHZWU3BVbDdvdUxKOE9sVFBsdWhQR1dtQl9paEpqb1RGY0JnMVRVZjFuS3p2?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "source": "Laodong.vn",
+      "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -420,17 +486,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-m-n-danh-ph-n-bi-n-xuy-n-t-c-ch-ng-ph-ng-b-t-nh-h-ng-y-n",
-      "title": "Mượn danh phản biện để xuyên tạc, chống phá - Đảng bộ Tỉnh Hưng Yên",
-      "summary": "Mượn danh phản biện để xuyên tạc, chống phá Đảng bộ Tỉnh Hưng Yên",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXA1SGlwc040OU9DSDEyNmpraWlSUnBwQ28zMy1zUnBQTnFOOXh2QWFQa0pfeWNaWTVMcWt6Rk1CVUJPcUZqcFZyNVBaZkJvTkpKZXlrMl9QSHRvR2tNOTdySTZNRm5oWUV3UG81Tk1FcEFxR0xySU05MlNvWW5OUnAtRkc?oc=5",
-      "published": "2026-11-27T13:23:06+00:00",
-      "source": "Đảng bộ Tỉnh Hưng Yên",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-h-i-ph-ng-x-l-ng-i-ng-t-i-th-ng-tin-sai-s-th-t-v-v-nghi-b-t-c-c-tr-em-t-p-ch-i-n-t-l",
       "title": "Hải Phòng: Xử lý người đăng tải thông tin sai sự thật về vụ nghi 'bắt cóc trẻ em' - Tạp chí Điện tử Luật sư Việt Nam",
       "summary": "Hải Phòng: Xử lý người đăng tải thông tin sai sự thật về vụ nghi 'bắt cóc trẻ em' Tạp chí Điện tử Luật sư Việt Nam",
@@ -486,12 +541,12 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-lu-n-i-u-l-c-l-ng-xuy-n-t-c-ph-ng-th-c-l-nh-o-c-a-ng-i-v-i-v-n-h-a-b-o-qu-n-i-nh-n-d",
-      "title": "Luận điệu lạc lõng xuyên tạc phương thức lãnh đạo của Đảng đối với văn hóa - Báo Quân đội nhân dân",
-      "summary": "Luận điệu lạc lõng xuyên tạc phương thức lãnh đạo của Đảng đối với văn hóa Báo Quân đội nhân dân",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQLWptR1phRnRMZU41U3ZBUXpPLWZnNDd1aXpDaU00RENPa1FMVXc5SHRGMWJSU1I4SFBrY1ItQUpEbi0wZ0w1RkVNejZfMExtZGdOZi1IcWx2Yy1lemlnMUFsbERLTjlPdGNkSlVBYXBBeWNZUno5ckRxaG5qZng0VGh2M2FVSlNTaW1jLTdidkVndEVPQnpwWlFvdkplcFRyeWtZak1yajBtOFdYYTFWRHBGYXFQTHc0UnpfcGxIM0NUYTVEX18wOXZXZlJudw?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "source": "Báo Quân đội nhân dân",
+      "id": "news-google-com-b-ph-t-12-5-tri-u-ng-v-b-nh-lu-n-xuy-n-t-c-nh-h-ng-uy-t-n-l-nh-o-b-o-d-n-tr",
+      "title": "Bị phạt 12,5 triệu đồng vì bình luận xuyên tạc, ảnh hưởng uy tín lãnh đạo - Báo Dân trí",
+      "summary": "Bị phạt 12,5 triệu đồng vì bình luận xuyên tạc, ảnh hưởng uy tín lãnh đạo Báo Dân trí",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRQUWd4YUJOMnN2RGFKb1Y3dmdsdmt3LW1fWGxVZVpTMUYwR29OeGVCSXpmRmpBZXZueXVTV09McWw2TzhteDhGNDVJblZfejU4aWcwQVQ2Sllsb3pudy1rNTZOdlFWVVd2MXQ5ek4tdDJlc2NEaTREb1FwSHNYdERjMk5qOHYzVkxBcmdfOU5kbzdXbkxUUTBBX3lkampjMWQ5aDlhSzh0R2k2SXpaWXkyWlZuNWxIYmRlVEljcEtBWnc?oc=5",
+      "published": "2026-11-21T08:00:00+00:00",
+      "source": "Báo Dân trí",
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -504,17 +559,6 @@
       "published": "2026-11-21T08:00:00+00:00",
       "source": "Công an tỉnh Phú Thọ",
       "topic": "Xã hội",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-b-ph-t-12-5-tri-u-ng-v-b-nh-lu-n-xuy-n-t-c-nh-h-ng-uy-t-n-l-nh-o-b-o-d-n-tr",
-      "title": "Bị phạt 12,5 triệu đồng vì bình luận xuyên tạc, ảnh hưởng uy tín lãnh đạo - Báo Dân trí",
-      "summary": "Bị phạt 12,5 triệu đồng vì bình luận xuyên tạc, ảnh hưởng uy tín lãnh đạo Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbmRQUWd4YUJOMnN2RGFKb1Y3dmdsdmt3LW1fWGxVZVpTMUYwR29OeGVCSXpmRmpBZXZueXVTV09McWw2TzhteDhGNDVJblZfejU4aWcwQVQ2Sllsb3pudy1rNTZOdlFWVVd2MXQ5ek4tdDJlc2NEaTREb1FwSHNYdERjMk5qOHYzVkxBcmdfOU5kbzdXbkxUUTBBX3lkampjMWQ5aDlhSzh0R2k2SXpaWXkyWlZuNWxIYmRlVEljcEtBWnc?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "source": "Báo Dân trí",
-      "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -536,28 +580,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXJrc3Q0dlBJSEhOUmo4d1pyYTIyQ1BSeWJoT0dDQ0pzUlFpcjBLNEstTGZod3V4MTd0Q3Q5ZTZXendWTS1iLS1kbzBlRmhTel9PWW1iM0R4dTZfYUNkQ1g3ZHU3RlFwMlZmTFZWb2cxLXQ3M3VLQ3hkcnY0SzdzRi16RzlOVmZ3M1NQdU8wOXlXd254azU0RHJ4OTVrT1dEWUxEOHhRWUxBQjE0elJz?oc=5",
       "published": "2026-11-18T08:00:00+00:00",
       "source": "dangcongsan.vn",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-c-nh-gi-c-tr-c-lu-n-i-u-xuy-n-t-c-07-d-n-lu-t-do-b-c-ng-an-ch-tr-so-n-th-o-tr-nh-qu-",
-      "title": "Cảnh giác trước luận điệu xuyên tạc 07 dự án Luật do Bộ Công an chủ trì soạn thảo trình Quốc hội tại Kỳ họp thứ 2, khóa XVI. - laichau.gov.vn",
-      "summary": "Cảnh giác trước luận điệu xuyên tạc 07 dự án Luật do Bộ Công an chủ trì soạn thảo trình Quốc hội tại Kỳ họp thứ 2, khóa XVI. laichau.gov.vn",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOamF1Rk5IZzd5ZXEyZFQwTk9majJma0lmS2dnTk4wazFfcHFPb3pjU2lXWEJzR3NaeHJrTWZkbERDWnRnZXpPOFl1NURNckhrX0RyVS1EOHU3azRLeXFhbmwxME84WmJkYVViS2F3aUhDRXVRcnVLYW5qWklBdGdXcHphNlBadDNsYzFxbGtTekR3eVg1Q0Y3bGVhblBKVmM1LUdoSmlpYk9pREV1ekNvTVhBZXJ6b0Q1bkJWQmxLRGtBcjZweXMzUzVfbUE0cGpuYWhzUlhFNEc5S2VBLWlIOHhJMFV3U3dOUVdyUHZUZXFkX05mbUpCT083R1h1V2N6QVNYdUxGbUpwMmxpc3J6LVI5WERqSl9wZmc?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "source": "laichau.gov.vn",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-kh-i-t-facebooker-th-nh-l-lai-q1-v-tiktoker-h-o-h-n-mini-v-h-nh-vi-b-a-t-xuy-n-t-c-t",
-      "title": "Khởi tố Facebooker ‘Thành Lê Lai Q1’ và Tiktoker ‘Hảo Hán Mini’ về hành vi bịa đặt, xuyên tạc trên mạng xã hội - Báo Công an Thành Phố Hồ Chí Minh",
-      "summary": "Khởi tố Facebooker ‘Thành Lê Lai Q1’ và Tiktoker ‘Hảo Hán Mini’ về hành vi bịa đặt, xuyên tạc trên mạng xã hội Báo Công an Thành Phố Hồ Chí Minh",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNd3VfcjljR21zdExidjA5cE1MQk53dk5DTjRENlFNV2x6RzhYTHlvcHpqQlg3QVpjQ0RiTkV5Q0tiYVBBRTFQczhxOWx0Nk51N01TTGVkLWp6TXR4aXZYV0dFalo1YzhKcThHVDlmUnlSSzZROGpOeUMwQk1zRllDeTAxb1JPUDhkRnh0YU84WUxlQ2gyZkhKWF9KNUgtdmpzdDBKSUhjVm9ZM2w2cWFibEdISnVib1BEYzNWdTJNaXd5ZnpEYmVNUUozSDJZdjlzRHJFVjloTnNLZG1TNE9Fcm9oaTRzbE4ybUJoS1FoMUR0TXJWcTBpTU9GM1N0VjRrZTh3QXhxUk55Q2dpS1BDTGs5b0t0QQ?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "source": "Báo Công an Thành Phố Hồ Chí Minh",
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -585,24 +607,24 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-kh-i-t-facebooker-th-nh-l-lai-v-ng-video-b-a-t-xuy-n-t-c-tr-n-m-ng-x-h-i-vtv-vn",
-      "title": "Khởi tố Facebooker “Thành Lê Lai” vì đăng video bịa đặt, xuyên tạc trên mạng xã hội - VTV.vn",
-      "summary": "Khởi tố Facebooker “Thành Lê Lai” vì đăng video bịa đặt, xuyên tạc trên mạng xã hội VTV.vn",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX0dWbVd6b3FpUEd0cGwwWlp4UUV2OXFiU0p0TFZtYXhOTTJpZGIxLUt0UVRveTRhWXk2aXo4ejF3OGpnVDg3TjA5THJjaE55eHVwYi04dEhKOXRXRU9KNzYteFVtN214Mmc2M0tzcS04T2o1T25DYkJuQmpYMDdPSW9qUTFtcy1JaW9yR3lGeDl6MTM0R2lTNTlzZ0VvMDFWdmlMV1FuUXNIem4wcVlrVFdqNW4xTTUzalE?oc=5",
+      "id": "news-google-com-kh-i-t-facebooker-th-nh-l-lai-q1-v-tiktoker-h-o-h-n-mini-v-h-nh-vi-b-a-t-xuy-n-t-c-t",
+      "title": "Khởi tố Facebooker ‘Thành Lê Lai Q1’ và Tiktoker ‘Hảo Hán Mini’ về hành vi bịa đặt, xuyên tạc trên mạng xã hội - Báo Công an Thành Phố Hồ Chí Minh",
+      "summary": "Khởi tố Facebooker ‘Thành Lê Lai Q1’ và Tiktoker ‘Hảo Hán Mini’ về hành vi bịa đặt, xuyên tạc trên mạng xã hội Báo Công an Thành Phố Hồ Chí Minh",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNd3VfcjljR21zdExidjA5cE1MQk53dk5DTjRENlFNV2x6RzhYTHlvcHpqQlg3QVpjQ0RiTkV5Q0tiYVBBRTFQczhxOWx0Nk51N01TTGVkLWp6TXR4aXZYV0dFalo1YzhKcThHVDlmUnlSSzZROGpOeUMwQk1zRllDeTAxb1JPUDhkRnh0YU84WUxlQ2gyZkhKWF9KNUgtdmpzdDBKSUhjVm9ZM2w2cWFibEdISnVib1BEYzNWdTJNaXd5ZnpEYmVNUUozSDJZdjlzRHJFVjloTnNLZG1TNE9Fcm9oaTRzbE4ybUJoS1FoMUR0TXJWcTBpTU9GM1N0VjRrZTh3QXhxUk55Q2dpS1BDTGs5b0t0QQ?oc=5",
       "published": "2026-11-17T08:00:00+00:00",
-      "source": "VTV.vn",
+      "source": "Báo Công an Thành Phố Hồ Chí Minh",
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-x-ph-t-5-tr-ng-h-p-th-ng-tin-sai-s-th-t-li-n-quan-n-ng-nh-gi-o-d-c-chinhsachcuocsong",
-      "title": "Xử phạt 5 trường hợp thông tin sai sự thật liên quan đến ngành giáo dục - chinhsachcuocsong.vnanet.vn",
-      "summary": "Xử phạt 5 trường hợp thông tin sai sự thật liên quan đến ngành giáo dục chinhsachcuocsong.vnanet.vn",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQzFXcXlENU9abk0xNDlnYncyS3NNVkVaZGVaMm1PR3p3YWFtLUZPc1RydGxsU3BEc2FocFJIYTk3VWRBaGN3VHNKOWVWcXVXN2MzcFdzUzV1TUh5dTVUMW9TZWstQV9hakQ5QXlxeFp0VFIxVjVVVXNOaVlzQWJSXzF6b2dERUZkRGNNMTRxZnR2dTZSNkc3djUtdGsyTV82Z1dNMFk1WHVGa29RQXZ4azBZSExhb2pvTjhB?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
-      "source": "chinhsachcuocsong.vnanet.vn",
-      "topic": "Giáo dục",
+      "id": "news-google-com-kh-i-t-2-i-t-ng-t-o-d-ng-ph-t-t-n-video-b-a-t-xuy-n-t-c-tr-n-m-ng-x-h-i-vietnam-viet",
+      "title": "Khởi tố 2 đối tượng tạo dựng, phát tán video bịa đặt, xuyên tạc trên mạng xã hội - Vietnam+ (VietnamPlus)",
+      "summary": "Khởi tố 2 đối tượng tạo dựng, phát tán video bịa đặt, xuyên tạc trên mạng xã hội Vietnam+ (VietnamPlus)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZHVMRWc3VU1JdzRJbVdXZTY4ZUtwUE1ILVZlcmE3OThwZmZKVzlNVllOSHVKUVk2cm9uWVlxUUhtSkc4dU9YM0VjN1pVMUQ3VE5QUFdCNzdWc25nc2d6V2pwdGU1V0VZX2tfV19VTnlTQjFqVzA4LTJoaDhfLXU1SWlDd1BZa3R6ZGtmSlVxdVZvTUdKZGo4NG1tbFJaT3FHZnF3VlU4SnFtWGVUNkpJWGFJYmpzRE16ZmFrRzJ3?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "source": "Vietnam+ (VietnamPlus)",
+      "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -662,17 +684,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-c-nh-gi-c-th-o-n-xuy-n-t-c-b-i-nh-l-c-l-ng-c-nh-s-t-giao-th-ng-tr-n-kh-ng-gian-m-ng-",
-      "title": "Cảnh giác thủ đoạn xuyên tạc, bôi nhọ lực lượng Cảnh sát giao thông trên không gian mạng - Công an tỉnh Phú Thọ",
-      "summary": "Cảnh giác thủ đoạn xuyên tạc, bôi nhọ lực lượng Cảnh sát giao thông trên không gian mạng Công an tỉnh Phú Thọ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHlqdGVxbzNSNlY0ZTU5OHR5cXdaSnJuRTR5Q283czkyQUhrdHVMZXhHNEk0UEo3RUJjN083Y0FmTFp6M0lrTjMyUFBZTmZaMzJ0Y1BsY3Z2Y2duQnl0d2NIcUhOTUd1UURkVDNPeXA3NWVNREVFYk9rRzRaeEwwSDdBUENrSm92V2NBb3UtLWhnTW93djZR?oc=5",
-      "published": "2026-11-01T07:00:00+00:00",
-      "source": "Công an tỉnh Phú Thọ",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-c-ng-an-x-ia-hrung-ra-quy-t-nh-x-ph-t-12-5-tri-u-ng-i-v-i-01-tr-ng-h-p-ng-t-i-chia-s",
       "title": "Công an xã Ia Hrung ra quyết định xử phạt 12,5 triệu đồng đối với 01 trường hợp đăng tải, chia sẻ thông tin sai sự thật trên không gian mạng - gialai.gov.vn",
       "summary": "Công an xã Ia Hrung ra quyết định xử phạt 12,5 triệu đồng đối với 01 trường hợp đăng tải, chia sẻ thông tin sai sự thật trên không gian mạng gialai.gov.vn",
@@ -695,12 +706,12 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-quy-nh-m-i-v-ph-ng-ch-ng-tin-gi-tin-sai-s-th-t-c-hi-u-l-c-t-ng-y-05-10-2026-congan-q",
-      "title": "Quy định mới về phòng, chống tin giả, tin sai sự thật có hiệu lực từ ngày 05/10/2026 - congan.quangngai.gov.vn",
-      "summary": "Quy định mới về phòng, chống tin giả, tin sai sự thật có hiệu lực từ ngày 05/10/2026 congan.quangngai.gov.vn",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQR1RtVUlOLVA0aXVmSjZDbWdkUWVLWGhoYzZTUm5raExaSnlNUUYxV0xXSVVKdG41ZVRWM3JUSkgxSTNUamNaTUNRSmxpTlpVNFJNYXU2Y2FxVnhMUHFwaTV3bVBVREZFUnpzZ1E1UTc5cnFwS3BrU2R0eFdwWjFzcUp0TkExQkw3LUlQZWZENGc0X0dpZVVuUTBlN25UZm1oLTNLU09BRVVBNENyVHY2X2RWQ3lxZi1HNGx3NWNHUDZvbG8yVTl0UUxjT19RR1NfNjNOV0tldlp4NDdtYW9pSGxoZEpDQmRnc0E?oc=5",
-      "published": "2026-10-12T07:00:00+00:00",
-      "source": "congan.quangngai.gov.vn",
+      "id": "news-google-com-ki-n-quy-t-u-tranh-v-i-tin-gi-tin-sai-s-th-t-an-ninh-h-i-ph-ng",
+      "title": "Kiên quyết đấu tranh với tin giả, tin sai sự thật - An ninh Hải Phòng",
+      "summary": "Kiên quyết đấu tranh với tin giả, tin sai sự thật An ninh Hải Phòng",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQT0N1aU1JUXg4MjZVUUM4V29wQURiLTAycy1vc0hMLVVQaURLWm9jRXd6d0ZnOGgyeVc2ZkM5dVRmU29NUWZZNklZbDJZU1JkSkhpUmkwdC1FMVJmQkFjS1QycTBiQzJzckVkQUJ0czhQZTBjbDl1QXFlLWlPY2pJU1N3?oc=5",
+      "published": "2026-10-22T07:00:00+00:00",
+      "source": "An ninh Hải Phòng",
       "topic": "Khác",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -739,28 +750,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-ng-tin-xuy-n-t-c-tr-n-facebook-m-t-ng-i-b-ph-t-12-5-tri-u-ng-b-o-s-i-g-n-gi-i-ph-ng",
-      "title": "Đăng tin xuyên tạc trên Facebook, một người bị phạt 12,5 triệu đồng - BÁO SÀI GÒN GIẢI PHÓNG",
-      "summary": "Đăng tin xuyên tạc trên Facebook, một người bị phạt 12,5 triệu đồng BÁO SÀI GÒN GIẢI PHÓNG",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQkxIaXJsYk5WRE9UYUlLYkRtN0tRdkhBYkxYcnJjVF9jVTJ4R2VOXzJRS2FqTWpyV3VsMG5hOUU2THJlSDRraFhtaFVFSC14amVLYVQzRVJFLWFkZmFtSld4eEI1Q2NzQTJvNm5hVklTamdfS200VXNSWXZiMmItQ2xMQklGdmVQd2h3SVlVWTlzSVZNQUQxWHdubWtGSFBJN1hZdFA5Zlg?oc=5",
-      "published": "2026-10-10T07:00:00+00:00",
-      "source": "BÁO SÀI GÒN GIẢI PHÓNG",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ch-ng-nh-n-di-n-u-tranh-lu-n-i-u-xuy-n-t-c-ti-n-tr-nh-chuy-n-i-s-qu-c-gia-c-a-c-c-th",
-      "title": "Chủ động nhận diện, đấu tranh luận điệu xuyên tạc tiến trình chuyển đổi số quốc gia của các thế lực thù địch - CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "summary": "Chủ động nhận diện, đấu tranh luận điệu xuyên tạc tiến trình chuyển đổi số quốc gia của các thế lực thù địch CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPOUp2blZKdHZITlZCVFk1b2tqSkxBT0FKSXpLUkdCVE5pNEx2bDJBTVFsNXlheWdpbVh1YWJWbDZObGIyYnJaZm83MEtUVDhvS052WWlDeGF2cUZUVU95ZmVNNjl4RkJHdldpc1BYel9NRG9aWmtYM3FNcS1fM1JCYm5YX2Q0akJyNTJpMWR3c18tM0FRbXpMZTZjNmZJSTdpdDFmemY0Rl8xdFZZYU1NbVM4RjBDNmxIU21oVkFtV3NLcnFvNEVmVHFSUGN5bGRZRHRSeXNSYUtxOVpTZHdfSlVpTTN6UlA3dVBfYnI5YnU3clVtck9WS1J3?oc=5",
-      "published": "2026-10-09T07:00:00+00:00",
-      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-ng-chia-s-th-ng-tin-sai-s-th-t-tr-n-m-ng-b-ph-t-bao-nhi-u-ti-n-luatvietnam",
       "title": "Đăng, chia sẻ thông tin sai sự thật trên mạng bị phạt bao nhiêu tiền? - LuatVietnam",
       "summary": "Đăng, chia sẻ thông tin sai sự thật trên mạng bị phạt bao nhiêu tiền? LuatVietnam",
@@ -778,39 +767,6 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSC0wS0JmNU5fVk1FWnhRd1p1dzhHVWdyNW5xVWFZeDZELVF3ajM2RGFhYlJock14M0tGTW1PUzFhUktBQ09UVEFFUE56YTRpdU5TSFVKOTJrTHQwdWhTLXpqZ3J2aVJIdk5QVzQzeHRxVXhvSkFaLTdxVGlQWlY3dVZOc2lYaWpQWFg5RmRTUnpoMGJtMWZnZk9QOU9DbURfZDhJaDlibVljQmhr?oc=5",
       "published": "2026-10-08T07:00:00+00:00",
       "source": "media.chinhphu.vn",
-      "topic": "Xã hội",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ch-ng-nh-n-di-n-ph-n-b-c-lu-n-i-u-xuy-n-t-c-lu-t-t-n-ng-ng-t-n-gi-o-n-m-2026-c-ng-an",
-      "title": "Chủ động nhận diện, phản bác luận điệu xuyên tạc luật tín ngưỡng, tôn giáo năm 2026 - Công an Hưng Yên",
-      "summary": "Chủ động nhận diện, phản bác luận điệu xuyên tạc luật tín ngưỡng, tôn giáo năm 2026 Công an Hưng Yên",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHVfWlJ4a0tyMUpvU0J6emluODY5MFBwM2tUb0pKUE9wWm9ranRrekdRazdiWnFUaHpRNGVmN0RNa29wS2ZvdmVRcnBXODFOM21YdWdMaU9kU3FPMnZlWFV3dktSMTUxN0xqYnROMm5RLXplb1R1M0FpZ0FDbHl0R2dtQWJ4dF9JbmEyME5fX0FYdVBiTjZxNmlvS18yWjF6YTNWSnBFMFozU3lpLWQwN004b1dQMGl2MGszSnp3OHdrQQ?oc=5",
-      "published": "2026-10-08T07:00:00+00:00",
-      "source": "Công an Hưng Yên",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-quy-tr-nh-x-l-tin-gi-tin-sai-s-th-t-mst-gov-vn",
-      "title": "Quy trình xử lý tin giả, tin sai sự thật - mst.gov.vn",
-      "summary": "Quy trình xử lý tin giả, tin sai sự thật mst.gov.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa1MxQmROU2xhN1VoSU52MUtmQUNYc3hYNzZwaWlUdmRxZ1g5OVk3d19Pd0FicHJSY3NEZGNwOUVHN21Bel9Xd3FKOWJzWmliZEZDVDBxU096VlNXT1JCWXBwN0ItekpBal9lQ2wwV19mVjZLb2d3cVQ2X2ZJU1ZWVFppaXNWWUwz?oc=5",
-      "published": "2026-10-07T07:00:00+00:00",
-      "source": "mst.gov.vn",
-      "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-x-ph-t-ng-i-n-ng-ng-th-ng-tin-sai-s-th-t-tr-n-m-ng-x-h-i-b-o-d-n-tr",
-      "title": "Xử phạt người đàn ông đăng thông tin sai sự thật trên mạng xã hội - Báo Dân trí",
-      "summary": "Xử phạt người đàn ông đăng thông tin sai sự thật trên mạng xã hội Báo Dân trí",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOandWVndIOVE4WXJ3Vm5BdURqUGUxdktzUktYdm1WUGdKdFlORnY0SURUS2NoV1V6WjJhcnlveTdwX0hVMU1RTldHR1dUQVdJbzljVk1jclR5MWtuWnNnQnRHd0g5LUNJR3Vfc24tNW9sZXdqWUlYYjBid2lrUkd5SnNkUGRLLTdrRVY5NlJ4ekJYZXF5TC1qOFdCdDJqSHpjVVJxLUlTZUQzbk12QWJwbE1hWmY0XzdrWkQw?oc=5",
-      "published": "2026-10-06T07:00:00+00:00",
-      "source": "Báo Dân trí",
       "topic": "Xã hội",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -838,17 +794,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-tin-gi-do-ai-t-o-ra-c-ng-ph-i-c-g-n-nh-n-tin-gi-tin-sai-s-th-t-luatvietnam",
-      "title": "Tin giả do AI tạo ra cũng phải được gắn nhãn “TIN GIẢ, TIN SAI SỰ THẬT” - LuatVietnam",
-      "summary": "Tin giả do AI tạo ra cũng phải được gắn nhãn “TIN GIẢ, TIN SAI SỰ THẬT” LuatVietnam",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeDJsNTczUl8zY1I0VFhfUlNRY1VOVzZ4TmtmOEl3QkEteUFsNnlka2hHMmZYRmN0VU5zRVMteWFEbkpRNkZVcklMT3JDWEpxWUhfZkJGMXhmcU1jbGxDalNEUXc2dVRTaFh0YURhTXF3Z0tUWC1wODh2THltSFBsM25XOThhSVhMUWRfZnpOSklkVlFQZm81NWRHTHAzMFBMc1ZlMFlyVl9oMFE1WXVrS2RYbTdwZl9KdUloY0R4ekVZU0ZObmExTGZCTQ?oc=5",
-      "published": "2026-10-05T07:00:00+00:00",
-      "source": "LuatVietnam",
-      "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-c-ng-an-x-ph-t-ng-i-ph-n-h-i-ph-ng-chia-s-th-ng-tin-xuy-n-t-c-tr-n-m-ng-x-h-i-laodon",
       "title": "Công an xử phạt người phụ nữ ở Hải Phòng chia sẻ thông tin xuyên tạc trên mạng xã hội - Laodong.vn",
       "summary": "Công an xử phạt người phụ nữ ở Hải Phòng chia sẻ thông tin xuyên tạc trên mạng xã hội Laodong.vn",
@@ -867,17 +812,6 @@
       "published": "2026-10-02T07:00:00+00:00",
       "source": "Báo Thanh Hóa",
       "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-c-nh-gi-c-th-o-n-l-i-d-ng-ai-deepfake-deepvoice-xuy-n-t-c-tr-n-kh-ng-gian-m-ng-c-ng-",
-      "title": "Cảnh giác thủ đoạn lợi dụng AI, deepfake, deepvoice để xuyên tạc trên không gian mạng - CÔNG AN TỈNH CÀ MAU",
-      "summary": "Cảnh giác thủ đoạn lợi dụng AI, deepfake, deepvoice để xuyên tạc trên không gian mạng CÔNG AN TỈNH CÀ MAU",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPX013TlNadmk5eHU0c2xnTWpqN0pBTjdvUjBScHR6VEkzUWNKT05QU21mSGxQNUdKSzVkbEpzNU5LaGdMV2lyUi14cWwtZ3NMODVreUpteXpnZzF2SE1mU19qa1Q0Q1lBYWxmSGRxMlJfU1Q5X01fVE9qbkpjN2FhWTBxZVZTeHpiWWl3NWU5T29LWjNoUzhHRE9KSEtrLUlJSW44LTlidHdyX2QwVW9rSFdHSFVPOUNzRTY2S0RNRGFIcl93?oc=5",
-      "published": "2026-10-02T02:52:24+00:00",
-      "source": "CÔNG AN TỈNH CÀ MAU",
-      "topic": "An ninh mạng",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
@@ -926,6 +860,17 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
+      "id": "news-google-com-c-nh-b-o-h-u-qu-ph-p-l-khi-ng-t-i-chia-s-tin-gi-tin-sai-s-th-t-c-ng-an-h-ng-y-n",
+      "title": "Cảnh báo hậu quả pháp lý khi đăng tải chia sẻ tin giả, tin sai sự thật - Công an Hưng Yên",
+      "summary": "Cảnh báo hậu quả pháp lý khi đăng tải chia sẻ tin giả, tin sai sự thật Công an Hưng Yên",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3BpS3NtOVotSGVHQUx2VWYtQXRnTW43MmhzRDUtdWFWV19uOF9XZmZxT2ljLTZWTlVwSXNHcHRmbkZnNXlicHNvbGVaMk0zdm1rbWxDaDNPMi1oYmNaRWpSendpdUptZnZpS2xtTHV2UDI1b25wX09XeXhzZ3BhRld3S09GSzBLbXUxMVhWNVVjWk42dFpiRm9hQnVVTUdvVFFJaGV4czFqcThuYW1kdk5B?oc=5",
+      "published": "2026-09-27T13:31:16+00:00",
+      "source": "Công an Hưng Yên",
+      "topic": "Khác",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
       "id": "news-google-com-nh-n-di-n-ki-n-kh-c-bi-t-v-th-ng-tin-xuy-n-t-c-tr-n-kh-ng-gian-m-ng-trong-t-nh-h-nh-",
       "title": "Nhận diện ý kiến khác biệt và thông tin xuyên tạc trên không gian mạng trong tình hình hiện nay - Học viện Cảnh sát nhân dân",
       "summary": "Nhận diện ý kiến khác biệt và thông tin xuyên tạc trên không gian mạng trong tình hình hiện nay Học viện Cảnh sát nhân dân",
@@ -937,12 +882,12 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-c-nh-gi-c-tr-c-nh-ng-lu-n-i-u-xuy-n-t-c-v-ch-nh-s-ch-x-h-i-nh-cho-l-c-l-ng-v-trang-c",
-      "title": "Cảnh giác trước những luận điệu xuyên tạc về chính sách xã hội, nhà ở cho lực lượng vũ trang - Công an Hưng Yên",
-      "summary": "Cảnh giác trước những luận điệu xuyên tạc về chính sách xã hội, nhà ở cho lực lượng vũ trang Công an Hưng Yên",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaEwtTU5KSkp3cVlQWnYwRkI3Mm9TenBUNGJhLU9ESW1RbDdpMzRKazNzZGVmbDg5ZVQwY0lDZm5FRlRuS1AtT1ZBUUVDbXpoR1ROS1VmdVVobV9PZ3YtVUpYcHdWc055UDlORVhEalNzVWtBeW1McUNfOVMtb202RjhGcGxLWG0wT3BLS3pKeFY0VVp2aE1SRGxxb3B1WjdwcGZLNWsyYnhJcjZTa3BJbjhsZEx0Sy0wZWd4Uk5CYTcxVmVSYldXdWFxWE0weDg?oc=5",
-      "published": "2026-09-15T07:00:00+00:00",
-      "source": "Công an Hưng Yên",
+      "id": "news-google-com-c-nh-gi-c-tr-c-c-c-th-o-n-xuy-n-t-c-ch-ng-ph-tr-n-kh-ng-gian-m-ng-ubnd-th-nh-ph-h-i-",
+      "title": "Cảnh giác trước các thủ đoạn xuyên tạc, chống phá trên không gian mạng - UBND Thành phố Hải Phòng",
+      "summary": "Cảnh giác trước các thủ đoạn xuyên tạc, chống phá trên không gian mạng UBND Thành phố Hải Phòng",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRUtqLTZ5ZWdPTTl1RElBd0ZYOTVsMmZkVHRzaVlLS2djdGNWV0Q1NkEtOGJmcDZTbzFoMVJrbFNWXzlRS1lKQmV6WGFta2FPdW1HT19pNTMxTHNlOFZheWRBOHBCemNqaFBnSklHeUFSdjA2bkVxdzJON1dORFZzeG9iOEtNalZ5ZjNLcHJLcFZON0RJMkhEQW90RmVsZlF5czdnYXdxcmNkd1FNTVpTNWVVa0ZnMkcteUIwQWdZcXMwd0VZMWhwYnNZaEs?oc=5",
+      "published": "2026-09-12T07:00:00+00:00",
+      "source": "UBND Thành phố Hải Phòng",
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -954,17 +899,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0tnd1BURlo3blJTcXo3TjFNYW5QbHhNLTJWVVFMVlktUFBNY25yVC1tWTc2TnRPZ1pJaFczeTE5T1dmSlNjZlVlQzRPeFpQb1hRWkhTblE4VmF2TnI3Q0RlMzY5eG0tNkRHd095ajVxa3BLNEVpWm50aUFwQjNPTkt6cEpyZ2pkQllGc1JmcXlTYzA5aFFhQlBpQlF2WDJfLXQyRnpNR2FVQmFnQUJXMnRHLXpqTUE1?oc=5",
       "published": "2026-09-12T07:00:00+00:00",
       "source": "thuonghieucongluan.com.vn",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-b-t-giam-i-t-ng-ng-48-video-xuy-n-t-c-vu-kh-ng-c-c-ng-ch-l-nh-o-c-quan-nh-n-c-b-o-c-",
-      "title": "Bắt giam đối tượng đăng 48 video xuyên tạc, vu khống các đồng chí lãnh đạo, cơ quan Nhà nước - Báo Công An Đà Nẵng",
-      "summary": "Bắt giam đối tượng đăng 48 video xuyên tạc, vu khống các đồng chí lãnh đạo, cơ quan Nhà nước Báo Công An Đà Nẵng",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUmR2OTRtanB5bndQSVQxQWdWNnp2REdZbkNKRWtsbWlndFFfWkdXMFY2NUx0ZXJBdDBvT2JzY096YVY2WlJVT0RMNzdLeUc5aXhuQmhabENxaXJwQVNlbkVWMGlUZTNCYnd2RXkyNkpIWlZjaEhCZmZGa1pSSWJHa09KYkM2akQ3UFQyU2RYZEduN2JvOGhveDkxRmppaHlTOXNmSnRZLVFxTVFmRXVnOFNISjJNZGtLVUpaMi1QMEZudFlq?oc=5",
-      "published": "2026-09-12T07:00:00+00:00",
-      "source": "Báo Công An Đà Nẵng",
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
@@ -1014,28 +948,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-lo-t-a-ph-ng-b-c-tin-gi-v-ti-p-t-c-s-p-nh-p-x-ph-ng-laodong-vn",
-      "title": "Loạt địa phương bác tin giả về tiếp tục sáp nhập xã, phường - Laodong.vn",
-      "summary": "Loạt địa phương bác tin giả về tiếp tục sáp nhập xã, phường Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTU5NczJRS1ZQaEFJY0xwZGZNT05ZY1V5MnQtVDFHaVhHTUFkU2Etc0JNb045QTNMNjc3bWJySnQ2TmZhUjRNa2xNSFNLT3VwUGtCdnJHYXZ1eEZfTV9BOUFLRnZXRUs3RC0tejU0ZGNhYnJDQmNXRGJqZ2ZZZHNpRExOY2V6NXpHZUhsaThQWUFpRmh2Vlo2LUhJSHlpUQ?oc=5",
-      "published": "2026-08-23T07:00:00+00:00",
-      "source": "Laodong.vn",
-      "topic": "Xã hội",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
-      "id": "news-google-com-ch-nh-ph-ban-h-nh-quy-nh-m-i-v-x-l-tin-gi-tin-sai-s-th-t-thitruongtaichinhtiente-vn",
-      "title": "Chính phủ ban hành quy định mới về xử lý tin giả, tin sai sự thật - thitruongtaichinhtiente.vn",
-      "summary": "Chính phủ ban hành quy định mới về xử lý tin giả, tin sai sự thật thitruongtaichinhtiente.vn",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTVSaWRISlFtX1M3eEJBamxBTEVfRFdPVWQyb2R1NWZzX1gtTk9Tc1d1LUF2VHFlV1BJdVAwX190WDU0cV9kcG4zc2c2WlZUcmNJRTN0c0huTFJlZW9raFJLWS1QV1VZWTRRdVlFcmZaV25kc1hDMFZ0bHRhUVpqWUxpRGVwOVkwVkxKclRBRFR5emg2Y2t6YkNBZnU4NVA5R0JESWxsVkV3M0V6Y0x3?oc=5",
-      "published": "2026-08-22T07:00:00+00:00",
-      "source": "thitruongtaichinhtiente.vn",
-      "topic": "Khác",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-quy-tr-nh-x-l-tin-gi-tin-sai-s-th-t-baochinhphu-vn",
       "title": "Quy trình xử lý tin giả, tin sai sự thật - baochinhphu.vn",
       "summary": "Quy trình xử lý tin giả, tin sai sự thật baochinhphu.vn",
@@ -1069,17 +981,6 @@
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     },
     {
-      "id": "news-google-com-c-nh-gi-c-tr-c-lu-n-i-u-xuy-n-t-c-c-a-h-i-anh-em-d-n-ch-tr-n-kh-ng-gian-m-ng-c-ng-an",
-      "title": "Cảnh giác trước luận điệu xuyên tạc của “Hội Anh em Dân chủ trên không gian mạng - CÔNG AN TỈNH CÀ MAU",
-      "summary": "Cảnh giác trước luận điệu xuyên tạc của “Hội Anh em Dân chủ trên không gian mạng CÔNG AN TỈNH CÀ MAU",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLVNkSnZjd1kyUWR6UXV6X0FadlZWdEpmZjFOcUVEcE5hZTM4V1ZCeDRacFRER3BkN2ZQMWpqSjlTRExkeXBBXy1xN3pDLWVYNU1KRUdvTFRqMlM2bVpRN1R2eTVSS3p2UVVvT3VnbzBobFZNMU9DS3BBOEE0RUFxR0FvU2lwRVNtWXlaOUhYcFhiTjJUWk1ZMnhVU25tX1RwX0NQRUpCdUYtamNORlItbTlaTUdnTXlHT29xTmk0WQ?oc=5",
-      "published": "2026-08-18T01:36:33+00:00",
-      "source": "CÔNG AN TỈNH CÀ MAU",
-      "topic": "Chính trị - chính sách",
-      "platform": "Báo chí / nguồn công khai",
-      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
-    },
-    {
       "id": "news-google-com-c-ng-an-x-i-thanh-x-ph-t-ng-i-ng-tin-xuy-n-t-c-tr-n-facebook-laodong-vn",
       "title": "Công an xã Đại Thanh xử phạt người đăng tin xuyên tạc trên Facebook - Laodong.vn",
       "summary": "Công an xã Đại Thanh xử phạt người đăng tin xuyên tạc trên Facebook Laodong.vn",
@@ -1100,14 +1001,108 @@
       "topic": "Chính trị - chính sách",
       "platform": "Báo chí / nguồn công khai",
       "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-x-m-t-x-ph-t-tr-ng-h-p-ng-t-i-th-ng-tin-sai-s-th-t-tr-n-m-ng-x-h-i-c-ng-an-t",
+      "title": "Công an xã Mỹ Tú xử phạt trường hợp đăng tải thông tin sai sự thật trên mạng xã hội - CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "summary": "Công an xã Mỹ Tú xử phạt trường hợp đăng tải thông tin sai sự thật trên mạng xã hội CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM0xXR01xZEtHeXRwRUR3bXZjdUlEV0p6c19PUWt2UWtSTDVlTlJfaG1HZmNNLThWeGxrME5SU1BDRU9vdnFPdzBac2J4ekN1a1BXMTVtOTJzOTRwNmdtblAwMUNwaE91U29nUWxzQndaUDB4OGJFT2JEOGtsamxwc1R1bTM2a3VYaDNRaE1WbHNEWUlOVEl1M2JTN2FROTJSaFdIRkhyNXJIR2xtdE5OQzBRSjAtbDg1NDVQWkZWRmpJckZTRFZyaUkzSlJBOHNWN0MxZVFBV0pkcWY4dlJJ?oc=5",
+      "published": "2026-08-03T07:00:00+00:00",
+      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "topic": "Xã hội",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-m-i-m-t-ph-n-tham-gia-nh-m-facebook-c-n-i-dung-xuy-n-t-c-l-n-l-m-vi-c-b-o-tu",
+      "title": "Công an mời một phụ nữ tham gia nhóm Facebook có nội dung xuyên tạc lên làm việc - Báo Tuổi Trẻ",
+      "summary": "Công an mời một phụ nữ tham gia nhóm Facebook có nội dung xuyên tạc lên làm việc Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdGk4QXVhMDhRanZTUloxdWJtSHNaZnBzXzhINlFHOUUzUWVhbk5YTXNQdE82Qm1iZEZ2RkpyVnFqWDRRT0lUTzVQS2huT0NWTzNSUmVWSjVPTGtxSWV2ZFd0elRGeHdvUEsyMm1tQ2c0eEM2endZRUlWRjE0eFpVZlNYbG1LVlZqUEI5Q2cxNmFrVXdnd2g1WS1sYjlXQl9hTFhoVnYtcjdvRVgwcllOc2lWTDhhNFNOMkdhLUhTOA?oc=5",
+      "published": "2026-07-30T07:00:00+00:00",
+      "source": "Báo Tuổi Trẻ",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-ng-an-t-nh-ninh-b-nh-t-ng-c-ng-u-tranh-ng-n-ch-n-x-l-nghi-m-c-c-ho-t-ng-tuy-n-truy",
+      "title": "Công an tỉnh Ninh Bình tăng cường đấu tranh, ngăn chặn, xử lý nghiêm các hoạt động tuyên truyền, phát tán tài liệu xuyên tạc lịch sử trên không gian mạng - Công An Tỉnh Ninh Bình",
+      "summary": "Công an tỉnh Ninh Bình tăng cường đấu tranh, ngăn chặn, xử lý nghiêm các hoạt động tuyên truyền, phát tán tài liệu xuyên tạc lịch sử trên không gian mạng Công An Tỉnh Ninh Bình",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQSUZNektqNGd2ZFBLdkt6ZVZnTTI3dU1MSGNfTlhJa3VDWGI3ZmhoeU9aNzZrRmo0Y3ZtSU9XSWgtOXRRODRkNDZ2cGI2MG5kQUk2bC1XMjgtMG1ZaVJYcEFoM1U2Ny1EOWlVdFVLa0lrR21KUnVUR2VzeDhzZXhyTHBiQ29jZjRmMFkwcXJYOVpJalZ6MnpOVFk3amVBSkZmWTNTc0VzTFhrNDI3anprd3hucVBwSFliVldGOXU4cVcxejJXSW5ia1FjR2o2Z09TSVdkOS1WZnBHRFRwV1VFZlF3QVQ2aXFlTVZraVdFazFLaUtvQzRzcDY1VFBvWnFoN0E4andkeUVxVUs5OUE?oc=5",
+      "published": "2026-07-29T07:00:00+00:00",
+      "source": "Công An Tỉnh Ninh Bình",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-chia-s-tin-sai-s-th-t-xuy-n-t-c-tr-n-m-ng-ng-i-n-ng-b-ph-t-12-5-tri-u-ng-b-o-tu-i-tr",
+      "title": "Chia sẻ tin sai sự thật, xuyên tạc trên mạng, người đàn ông bị phạt 12,5 triệu đồng - Báo Tuổi Trẻ",
+      "summary": "Chia sẻ tin sai sự thật, xuyên tạc trên mạng, người đàn ông bị phạt 12,5 triệu đồng Báo Tuổi Trẻ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPREdoc0Nta2xTc3RzYXFNbUtmY29qNERqdDc0TDlVVUl5WTlwTnMzX2Y3NG96SkFycW13RzR0bFJpX1ZoZzhFQm1IQlp6dG42ZV82SUNQRU5CM09QZi11MWZmZ2VHc3pzWEZxVUJnYjFWb2wtOEVHYjhWdmlPVzU0ZEhXY3NsZmx4QWxrenZnX1dQWFpSYmkwQmVWQkMxcnVKcTVmUEtvQ3pwbWJKMWYtTS0zS191VHk2UVF0d08xSQ?oc=5",
+      "published": "2026-07-24T07:00:00+00:00",
+      "source": "Báo Tuổi Trẻ",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-ch-ng-nh-n-di-n-ki-n-quy-t-u-tranh-v-i-c-c-lu-n-i-u-xuy-n-t-c-sai-tr-i-tr-n-kh-ng-gi",
+      "title": "Chủ động nhận diện, kiên quyết đấu tranh với các luận điệu xuyên tạc, sai trái trên không gian mạng - CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "summary": "Chủ động nhận diện, kiên quyết đấu tranh với các luận điệu xuyên tạc, sai trái trên không gian mạng CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcGo0bmV5ME85WWNYMEloSUM2ZGNUQVJ0SFdPVkxmTjkxZzZqZ3gxSTRubUdBSGlqNWJxb0dET0hJaTZpZ29tcUxXYURESk95NnpTMjhuYmNWdHN2SC1yMTBQa0Q0UlQxQjR0UzMtcVVJUklERFVQSXl4ZEVocGhQclJMREVaaGJtTV8tNE1lQUpJbTZ0bmRkaWFQOVlVVndFb1VVSFFOMG56M0hsVEdZdmw1TS1OSjE2ZVJxR3Bick1pbVZMNFNlMDJpZF9QdU1hRFlGSFJoM0NUV1BUXy1fSXZFTHpydVdwQ2dzaFhXcVA4X3FsUFIyN1g2YzNkdzgxU0ZNb0lyakI?oc=5",
+      "published": "2026-07-19T07:00:00+00:00",
+      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-th-o-n-xuy-n-t-c-m-i-tr-n-kh-ng-gian-m-ng-th-i-ai-vov-vn",
+      "title": "Thủ đoạn xuyên tạc mới trên không gian mạng thời AI - VOV.VN",
+      "summary": "Thủ đoạn xuyên tạc mới trên không gian mạng thời AI VOV.VN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjU5ejNvRXl1UWZKUDg5c18zdXRidVhfekNZQ0lhMGxlWUVnRDNmaWRCaE55anNTMDJSUEZmX0UzbXBSRXU4M25TM1VNSnV1eVJDUjRxRl9Ed3JLWmhoLXRuVFlRVlBVWVdIM1R3SzRKZEF0SzZNaHdUWm5NQ0xZV3NEVjdHU1NvYXl4UVpWUkRNV0VPcFJv?oc=5",
+      "published": "2026-07-19T07:00:00+00:00",
+      "source": "VOV.VN",
+      "topic": "Chính trị - chính sách",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-nh-gi-c-khi-s-d-ng-m-ng-x-h-i-chia-s-th-ng-tin-gi-m-o-sai-s-th-t-c-th-b-ph-t-n-30-",
+      "title": "Cảnh giác khi sử dụng mạng xã hội: Chia sẻ thông tin giả mạo, sai sự thật có thể bị phạt đến 30 triệu đồng từ ngày 01/7/2026 - CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "summary": "Cảnh giác khi sử dụng mạng xã hội: Chia sẻ thông tin giả mạo, sai sự thật có thể bị phạt đến 30 triệu đồng từ ngày 01/7/2026 CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQc2lYM0gydWVVcTdwZGFGNHJ4T3lOMUpRc09OTUFoYnZnSzdJRFdJdHNySkgtcUkyUXQ1WlEyNk1fVExnRWdaVzRyTVVlelhHZUZoR1BIZnh4eFU3akxiaFphWG1TNlZHeVljcWNoWkZyUEltdFRPTzdaVWN0am9jdWtKSjhVa0ZpRVZ3WXJIbXhZMjNOSk14RmU4WVBocmhST29yMEZrXzQ4RldBOERHMWJGckhfV1AySDlyRzBQUGJuNVlicGJxNEF3SU1OUl9GbWpScnNLcFhXd1dBUGdmbHNSQjdNc3B4NWdMTS13eTA2cUdNS3k2R1ctRno5a2tTMGVjTGN3bjhfVjNjTkRkaUVQbzZpRzh1V0djbFNqUk5ISy1hY3pEbUt3?oc=5",
+      "published": "2026-07-07T07:00:00+00:00",
+      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "topic": "An ninh mạng",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-c-nh-b-o-tung-tin-gi-tr-n-m-ng-c-th-b-x-ph-t-n-50-tri-u-ng-t-ng-y-01-7-2026-c-ng-an-",
+      "title": "Cảnh báo: Tung tin giả trên mạng có thể bị xử phạt đến 50 triệu đồng từ ngày 01/7/2026 - CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "summary": "Cảnh báo: Tung tin giả trên mạng có thể bị xử phạt đến 50 triệu đồng từ ngày 01/7/2026 CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdDBxVWhrSEdkWThpczRUU2RCUTAxWnFkX095OTR3V0IzSTlBVkx4MVVHYUI0RnA3ZWpkNEJQVHhFcWtjS2tIVlpUME40M0QzT1pkNkhOd01LUXNQeFdaT3YxMUF2VDEyYVp1d0cwbzJLamZ4MWF6Rk9pU3BNb2pjbDAxZGd2Y2h0U3VRSTJUbmpQR1FEdzNOTEZ2NUhpRmFDeG5DS21NeDJOMGJyc1lDdTh3SzBBWkx1MklDRVR0aklZYm1fb1hOLUhfY1lhNWlXSVJsOXZPSTcyT3JL?oc=5",
+      "published": "2026-07-02T07:00:00+00:00",
+      "source": "CÔNG AN THÀNH PHỐ CẦN THƠ",
+      "topic": "Khác",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
+    },
+    {
+      "id": "news-google-com-l-o-cai-x-ph-t-7-5-tri-u-ng-tr-ng-h-p-ng-t-i-th-ng-tin-sai-s-th-t-tr-n-m-ng-x-h-i-b-",
+      "title": "Lào Cai: Xử phạt 7,5 triệu đồng trường hợp đăng tải thông tin sai sự thật trên mạng xã hội - Báo Lào Cai điện tử",
+      "summary": "Lào Cai: Xử phạt 7,5 triệu đồng trường hợp đăng tải thông tin sai sự thật trên mạng xã hội Báo Lào Cai điện tử",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONXBlWlRLTlNjdndXeUVoWUNrWFN0YU42Zzc5UkhSTjFsMlhoT3RtTk55NXdrenVfYjVXOUZUNXFrYWdwTXMyRF93dHNXZkdydVp6cm53a2RmNHBvMUdFSGpZU3ZkZDdaazBmMjJrN3pwZ1NIY1ZZMkFBOGNQWm9iakplaHpwdVAyQzJGVG9xS3VYM0ZFNmlSMEYtUUxSWThTektadm9HcXE0ZHB2alduTVJqTGM5SG40MDczQ2VTRDY5ZTQ?oc=5",
+      "published": "2026-06-21T07:00:00+00:00",
+      "source": "Báo Lào Cai điện tử",
+      "topic": "Xã hội",
+      "platform": "Báo chí / nguồn công khai",
+      "note": "Đầu mối tự động thu thập theo từ khóa; cần biên tập viên mở nguồn và thẩm định trước khi sử dụng."
     }
   ],
   "sourceCount": 6,
-  "errors": [
-    {
-      "source": "VnExpress",
-      "error": "The read operation timed out"
-    }
-  ],
+  "errors": [],
   "editorialNotice": "RSS items are leads, not verified findings. No item is automatically classified as false or hostile."
 }
